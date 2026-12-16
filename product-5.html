@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Air Mini — NORD</title>
+    <link rel="icon" href="images/nord.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">К содержанию</a>
+    <header class="site-header">
+      <div class="top container">
+        <a class="logo" href="index.html" aria-label="NORD, главная"
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            stroke="currentColor"
+            stroke-width="0"
+          >
+            <path d="M1 21V3h5l12 12V3h5v18h-5L6 9v12z" /></svg
+          >NORD</a
+        >
+        <nav class="site-nav" id="nav" aria-label="Основная навигация">
+          <ul class="site-nav__list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="index.html#delivery">Доставка</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </nav>
+        <div class="tools">
+          <a class="icon" aria-label="Поиск" href="catalog.html#query"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+            >
+              <path d="M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0m-2.5 5.5L22 22" /></svg></a
+          ><a class="icon" aria-label="Заявка" href="order.html"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+            >
+              <path d="M4 7h16l1 14H3ZM8 9V6a4 4 0 0 1 8 0v3" /></svg
+          ></a>
+        </div>
+        <button class="icon menu" aria-label="Меню" aria-expanded="false" aria-controls="nav">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+          >
+            <path d="M2 5h20M2 12h20M2 19h20" />
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main id="main" class="section container">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a
+        ><svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.75"
+        >
+          <path d="M3 12h18m-7-7 7 7-7 7" /></svg
+        ><a href="catalog.html">Каталог</a>
+      </nav>
+      <div class="detail">
+        <div class="product-art">
+          <img src="images/5.webp" width="480" height="480" alt="Вкладыши с зарядным кейсом Air Mini" />
+        </div>
+        <div class="stack">
+          <div class="kicker">Наушники / В наличии</div>
+          <h1>Air Mini</h1>
+          <p class="lead">Вкладыши с зарядным кейсом</p>
+          <p>Каждый вкладыш весит 4 г. Кейс даёт три полных заряда и подключается через USB-C.</p>
+          <div class="row">
+            <strong class="price">4 990 ₽</strong
+            ><a class="button" href="order.html?id=5"
+              >Оставить заявку
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+              >
+                <path d="M3 12h18m-7-7 7 7-7 7" /></svg
+            ></a>
+          </div>
+          <h2>Характеристики</h2>
+          <div class="table-wrapper">
+            <table>
+              <tbody>
+                <tr>
+                  <th scope="row">Автономность</th>
+                  <td>6 ч работы</td>
+                </tr>
+                <tr>
+                  <th scope="row">Особенности</th>
+                  <td>С кейсом 24 ч</td>
+                </tr>
+                <tr>
+                  <th scope="row">Вес</th>
+                  <td>4 г</td>
+                </tr>
+                <tr>
+                  <th scope="row">Гарантия</th>
+                  <td>12 месяцев</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container foot">
+        <a class="logo" href="index.html" aria-label="NORD, главная"
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            stroke="currentColor"
+            stroke-width="0"
+          >
+            <path d="M1 21V3h5l12 12V3h5v18h-5L6 9v12z" /></svg
+          >NORD</a
+        ><a href="order.html">Оставить заявку</a><a href="contacts.html">Контакты</a
+        ><span>© NORD 2026</span>
+      </div>
+    </footer>
+    <div class="toast" role="status"></div>
+  </body>
+</html>
